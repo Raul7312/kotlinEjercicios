@@ -7,5 +7,5 @@ fun esNumeroArmstrong(n: Int): Boolean {
 
 fun main() {
     val num = 153
-    println("¿$num es un número Armstrong? ${esNumeroArmstrong(num)}")
+    println("$num es un número Armstrong? ${esNumeroArmstrong(num)}")
 }
